@@ -33,7 +33,7 @@ pub struct RegenerateCommand {
     all: bool,
 
     /// Regenerate only secrets that don't exist yet
-    #[arg(short = 'M', long)]
+    #[arg(long)]
     missing: bool,
 
     /// Show which secrets would be regenerated without writing anything
